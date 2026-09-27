@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Written permission is required before reuse; approved use must cite this software."
+title: "XSpecFit: Automated X-ray Spectral Fitting with PyXspec"
+type: software
+authors:
+  - family-names: "Varun"
+    given-names: "M."
+    affiliation: "CHRIST (Deemed to be University), Bengaluru, India"
+repository-code: "https://github.com/varunastronomy/xspecfit-spectral-fitting"
+abstract: "A standalone PyXspec workflow for multi-observation spectral fitting, uncertainty reporting, review, and consolidated tables."
+keywords: [X-ray astronomy, PyXspec, spectral fitting, scientific Python]
+version: 1.0.0
+date-released: 2026-09-27

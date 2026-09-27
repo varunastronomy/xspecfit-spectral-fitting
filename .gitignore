@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pha
+*.pi
+*.rsp
+*.rmf
+*.arf
+*.xcm
+*.log
+*_error_report.txt
+Final_spectral_fit_report.csv
