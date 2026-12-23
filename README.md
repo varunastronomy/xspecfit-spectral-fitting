@@ -1,12 +1,18 @@
-<p align="center"><img src="assets/xspecfit-banner.png" alt="Synthetic XSpecFit cover" width="100%"></p>
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="XSpecFit · Run PyXspec fits, report confidence intervals, and review results.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # XSpecFit
+
+[Synthetic XSpecFit cover](assets/xspecfit-banner.png)
 
 ### Automated X-ray spectral fitting with PyXspec
 
 [![Quality checks](https://github.com/varunastronomy/xspecfit-spectral-fitting/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/xspecfit-spectral-fitting/actions/workflows/quality-checks.yml)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![XSPEC](https://img.shields.io/badge/Backend-PyXspec-6D28D9)](https://heasarc.gsfc.nasa.gov/xanadu/xspec/python/html/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-177E78?logo=python&logoColor=white)](https://www.python.org/)
+[![XSPEC](https://img.shields.io/badge/Backend-PyXspec-177E78)](https://heasarc.gsfc.nasa.gov/xanadu/xspec/python/html/)
 
 XSpecFit is a standalone interactive workflow for applying saved XSPEC models across observation sets, controlling parameters, calculating confidence intervals, saving fit products, and consolidating observation-level reports into a final CSV. It supports both general fitting and targeted refitting of missing or flagged results.
 
